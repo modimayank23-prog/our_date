@@ -1,0 +1,10 @@
+body{margin:0;font-family:Arial;background:linear-gradient(135deg,#ffd6e8,#fff5f8);overflow:hidden}
+.page{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+.hidden{display:none}.hero,.photo{width:280px;height:280px;object-fit:cover;border-radius:20px;box-shadow:0 10px 25px #0003}
+button{padding:14px 30px;border:none;border-radius:30px;font-size:18px;cursor:pointer}
+#yes,#next{background:#ff4f8b;color:#fff}#no{position:fixed;background:#ddd}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;max-width:700px}
+.card{padding:12px;border:2px solid #ff8cb8;border-radius:15px;background:#fff;cursor:pointer}
+.card.sel{background:#ff4f8b;color:#fff}
+.heart{position:fixed;color:#ff69b4;animation:f 8s linear infinite}
+@keyframes f{from{transform:translateY(100vh)}to{transform:translateY(-10vh)}}
